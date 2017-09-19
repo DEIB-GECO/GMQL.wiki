@@ -1,7 +1,7 @@
 ![GMQL](https://github.com/DEIB-GECO/GMQL/blob/master/docs/gmql_logo.png)
 
-1. [What is GMQL?](https://github.com/DEIB-GECO/GMQL/wiki#what-is-gmql)
-2. [GenoMetric Query Language Engine](https://github.com/DEIB-GECO/GMQL/wiki#genometric-query-language-gmql-engine)
+1. [What is GMQL?](#what-is-gmql)
+2. [GenoMetric Query Language Engine](#genometric-query-language-gmql-engine)
 
 # WHAT IS GMQL?
 
