@@ -1,20 +1,21 @@
 ### Contents:
 
-* [Dependencies](#dependencies-and-imports)
+* [Dependencies and Imports](#dependencies-and-imports)
 * [Full example](#full-example)
-* [Select operation API](#select-operation-apis)
-* [Select operation With SemiJoin](#select-operation-with-semijoin)
-* [Genometric JOIN](#genometric-join-set-of-examples)
-* [Cover Operation](#cover-operation-set-of-examples)
-* [Genometric Map](#genometric-map-set-of-examples)
-* [Genometric Difference](#genometric-difference-set-of-examples)
-* [Union](#union-set-of-examples)
-* [Merge](#merge-set-of-examples)
-* [Order](#order-set-of-examples)
-* [Project](#project-set-of-examples)
-* [Extend](#extend-set-of-examples)
+* [GMQL Operations:](#GMQL-Operations)
+  * [Select operation API](#select-operation-apis)
+  * [Select operation With SemiJoin](#select-operation-with-semijoin)
+  * [Genometric JOIN](#genometric-join-set-of-examples)
+  * [Cover Operation](#cover-operation-set-of-examples)
+  * [Genometric Map](#genometric-map-set-of-examples)
+  * [Genometric Difference](#genometric-difference-set-of-examples)
+  * [Union](#union-set-of-examples)
+  * [Merge](#merge-set-of-examples)
+  * [Order](#order-set-of-examples)
+  * [Project](#project-set-of-examples)
+  * [Extend](#extend-set-of-examples)
 * [Full Example of reading from memory and Collecting data to memory](#full-example-of-reading-from-memory-and-collecting-data-to-memory-after-execution)
-* [TAKE operation](#take-operation)
+  * [TAKE operation](#take-operation)
 
 
 This section does not use GMQL compiler.  GMQL Directed Acyclic Graph (DAG) APIs are called directly. We constructed an API  for each command of GMQL (11 commands); they allow the use of GMQL in programming languages. GMQL Engine was developed using [SCALA language](https://www.scala-lang.org/), the following examples are created in SCALA.
@@ -66,7 +67,7 @@ All the imports below are used in all the documentation in GMQL APIs section, in
     val refInput = Array("/home/V2Spark_TestFiles/Samples/ref/")
     val output = "/home/V2Spark_TestFiles/Samples/out/"
 
-#### Full example
+## Full example
 
 All GMQL applications should contain the data parsing and reading operation and the materialising operation, as shown below, all the rest of the operations can fit in between the read and the store operations. The type of the parser to use is dependent on the dataset regions schema. There are set of built-in parsers, such as Bed parser, Narrow peaks parser, and Broad peaks parser, in addition to the CustomParser, which takes as an argument the path to the schema XML file. The first command should be reading the input datasets; remember that this is lazy processing, nothing will run until the server command *server.run()* is executed. 
 
@@ -89,6 +90,7 @@ server setOutputPath output_path MATERIALIZE cover
 server.run()
 ```  
 
+## GMQL Operations
 
 #### Select operation APIs
 
@@ -413,10 +415,10 @@ dataAsTheyAre.EXTEND(
     )
 ```
 
-#### Full Example of reading from memory and Collecting data to memory after execution.
+## Full Example of reading from memory and Collecting data to memory after execution.
 Data can be passed to GMQL as an RDD of meta and an RDD of regions. The following example shows how to pass the RDD as input for GMQL operation.
 
-You can collect the data from GMQL dataset in memory architecture (Arrays). This will trigger the lazy execution of GMQL. In case the data does not fit in memory, the system will give exception which is not handles (the user should handle this exception or make sure not to exceed the memory size). The output format set in GMQLSpzek Executor should be ***GMQLSchemaFormat.COLLECT***
+You can collect the data from GMQL dataset in memory architecture (Arrays). This will trigger the lazy execution of GMQL. In case the data does not fit in memory, the system will give exception which is not handles (the user should handle this exception or make sure not to exceed the memory size). The output format set in GMQLSpark Executor should be ***GMQLSchemaFormat.COLLECT***
 
 ```
     val conf = new SparkConf()
@@ -456,7 +458,7 @@ import it.polimi.genomics.core.DataStructures.CoverParameters._
 ```
 
 #### TAKE operation
-Just like Collect opertion, take executes the DAG of the operations and can be mixed with collect and Materialize operations in the same code. Take takes as an argument the number of regions to extract from the result dataset. This allow the programmer to control the memory overflow, in case he is not interested in loading the full dataset in memory.
+Just like Collect operation, take executes the DAG of the operations and can be mixed with collect and Materialize operations in the same code. Take takes as an argument the number of regions to extract from the result dataset. This allow the programmer to control the memory overflow, in case he is not interested in loading the full dataset in memory.
 
 Note: as for the collect operation, the output format should be selected as   ***GMQLSchemaFormat.COLLECT***
 ```
