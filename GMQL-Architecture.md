@@ -1,4 +1,4 @@
-## Contents:
+### Contents:
 * [Engine structure](#Engine-structure)
 * [Scripting GMQL](#Scripting-GMQL)
   * [Scripting GMQL plain text](#scripting-gmql-plain-text)
