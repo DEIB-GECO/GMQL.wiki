@@ -1,4 +1,4 @@
-## Contents
+### Contents:
 
 * [Dependencies](#dependencies-and-imports)
 * [Full example](#full-example)
