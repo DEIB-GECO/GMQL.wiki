@@ -1,5 +1,5 @@
 * [Home](./)
-* [Quick Start](./GMQL-QuickStart)
+* [Quick Start](./Quick-Start)
 * [How It Works](./How-It-Works)
   * [Dataset Structure](./Data-set-structure)
   * [Architecture](./GMQL-Architecture)
