@@ -1,7 +1,4 @@
 
-GenoMetric Query Language (GMQL) Engine
-=======================================
-
 A GMQL script is expressed as a sequence of GMQL operations with the following structure:
 ```
 <dataset> = operation(<parameters>) <datasets>
