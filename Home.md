@@ -1,3 +1,7 @@
+# WHAT IS GMQL
+
+GMQL is a closed algebra over datasets: each operation applies to one or two datasets including many samples; the result of each operation is a new dataset, also including many samples. Thus, operations build new regions and trace the provenance of each resulting sample, by computing the sample metadata. It is inspired by Pig Latin (a language in the Hadoop family) and targeted to cloud.
+
 GenoMetric Query Language (GMQL) Engine
 =======================================
 
