@@ -1,9 +1,14 @@
+# Contents
+1. [Installation](https://github.com/DEIB-GECO/GMQL/wiki/GMQL-QuickStart#gdms-installation)
+2. [Examples](https://github.com/DEIB-GECO/GMQL/wiki/GMQL-QuickStart#quick-start-examples)
+3. [One-click Start](https://github.com/DEIB-GECO/GMQL/wiki/GMQL-QuickStart#one-click-start)
 
+### Quick Start
 GMQL is a **GenoMetric Query Language**, that runs over GDMS, **Genomic Data Management System**. This manual will help you to install GDMS to get started scripting GMQL. 
 
 More information about [GDMS architecture](https://github.com/DEIB-GECO/GMQL/wiki/GMQL-Architecture) and and GDMS packages go to [GMQL](https://github.com/DEIB-GECO/GMQL/).
 
-### GDMS Installation
+# GDMS Installation
 
 #### Requirements 
 
@@ -22,7 +27,7 @@ More information about [GDMS architecture](https://github.com/DEIB-GECO/GMQL/wik
 	- Or see [Git installation website](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 	
 	
-####Installation
+#### Installation
 The [engine configurations](https://github.com/DEIB-GECO/GMQL/wiki/Configurations) should be set first for the shell installation.
 
  - In case of Cluster installation (see [engine configurations](https://github.com/DEIB-GECO/GMQL/wiki/Configurations)), make sure that your Hadoop installation is configured and running.
@@ -41,8 +46,7 @@ The [engine configurations](https://github.com/DEIB-GECO/GMQL/wiki/Configuration
 	 The installer will pull the latest code of GMQL from the [master branch of GMQL](https://github.com/DEIB-GECO/GMQL) and compile the code using maven, finally, copy the Jars to *lib/ directory*.
 
 
-Quick Start Examples
-==================
+# Quick Start Examples
 
 You will find in the package **bin/ folder** the following shell executables: 
 
@@ -75,8 +79,8 @@ You will find in the package **bin/ folder** the following shell executables:
 	The datasets mentioned in the code (ann, and exp) should be added to the repository first using repositoryManager command. You can find a sample data in examples/data/ann and examples/data/exp	folders.
 
 
-One click Start
-============
+# One click Start
+
 We provided a shell code that adds four datasets to GDMS repository and another shell script to run four scripts on those daatasets. 
 
 This code will add four datasets to the repository, run the code form GDMS installation folder:
