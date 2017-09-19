@@ -6,7 +6,7 @@
 
 GMQL is a **GenoMetric Query Language**, that runs over GDMS, **Genomic Data Management System**. This manual will help you to install GDMS to get started scripting GMQL. 
 
-More information about [GDMS architecture](https://github.com/DEIB-GECO/GMQL/wiki/GMQL-Architecture) and and GDMS packages go to [GMQL](https://github.com/DEIB-GECO/GMQL/).
+More information about [GDMS architecture](./GMQL-Architecture) and and GDMS packages go to [GMQL](https://github.com/DEIB-GECO/GMQL/).
 
 # GDMS Installation
 
@@ -14,7 +14,7 @@ More information about [GDMS architecture](https://github.com/DEIB-GECO/GMQL/wik
 
 - Linux (Ubuntu/Debian is recommended)
 - JDK 8 or higher
-- Hadoop Installation 2.7.x or higher (only in Cluster mode, check the [configurations](https://github.com/DEIB-GECO/GMQL/wiki/Configurations)).
+- Hadoop Installation 2.7.x or higher (only in Cluster mode, check the [configurations](./Configurations)).
 	- Guide for Hadoop installation can be found in [Hadoop installation page](https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-common/SingleCluster.html).
 - Maven installation (3 or greater) : 
 	- You can use this command in terminal (Ubuntu/Debian):  
@@ -28,9 +28,9 @@ More information about [GDMS architecture](https://github.com/DEIB-GECO/GMQL/wik
 	
 	
 #### Installation
-The [engine configurations](https://github.com/DEIB-GECO/GMQL/wiki/Configurations) should be set first for the shell installation.
+The [engine configurations](./Configurations) should be set first for the shell installation.
 
- - In case of Cluster installation (see [engine configurations](https://github.com/DEIB-GECO/GMQL/wiki/Configurations)), make sure that your Hadoop installation is configured and running.
+ - In case of Cluster installation (see [engine configurations](./Configurations)), make sure that your Hadoop installation is configured and running.
 
  - Download [GMQL Package](https://github.com/DEIB-GECO/GMQL_Package), 
 	- using the following terminal command: 		 
@@ -51,15 +51,15 @@ The [engine configurations](https://github.com/DEIB-GECO/GMQL/wiki/Configuration
 You will find in the package **bin/ folder** the following shell executables: 
 
 - [repositoryManager](https://github.com/DEIB-GECO/GMQL_Package/blob/master/bin/repositoryManager)
-	Run GMQL repository to find the user data sets installed. Inistially the user has no datasets in his repository and the user is not even registered. The first command to run is: 
+	Run GMQL repository to find the user data sets installed. Initially, the user has no datasets in his repository and the user is not even registered. The first command to run is: 
 	
 		repositoryManager RegisterUser
 	
-	which will register the user in GMQL repository. The user data will be created in GMQL repository home folder (set this directory in the [repository configurations](https://github.com/DEIB-GECO/GMQL/wiki/Configurations) )
+	which will register the user in GMQL repository. The user data will be created in GMQL repository home folder (set this directory in the [repository configurations](./Configurations) )
 	
-	For information about the repository manager see [repository shell APIs](https://github.com/DEIB-GECO/GMQL/wiki/Linux-Shell-API).
+	For information about the repository manager see [repository shell APIs](./Linux-Shell-API).
 - [GMQL-Submit](https://github.com/DEIB-GECO/GMQL_Package/blob/master/bin/GMQL-Submit)
-	This executable is used to submit GMQL script to GDMS engine **without** the use of GDMS repository. For example code see [GMQL examples](https://github.com/DEIB-GECO/GMQL/wiki/GMQL-Examples). The selection in this case is from a dataset directories and the materialization is to output directories. This is useful for trying GDMS without installing repository but not suggested for long use of GDMS, where a huge number of datasets are generated and the user starts to loose track of the generated datasets. 
+	This executable is used to submit GMQL script to GDMS engine **without** the use of GDMS repository. For example code see [GMQL examples](./GMQL-Examples). The selection, in this case, is from a dataset directories and the materialization is to output directories. This is useful for trying GDMS without installing repository but not suggested for long use of GDMS, where a huge number of datasets are generated and the user starts to loose track of the generated datasets. 
 	
 	Submit Example: 
 
@@ -71,7 +71,7 @@ You will find in the package **bin/ folder** the following shell executables:
 
 	
 - [GMQL-Submit-R](https://github.com/DEIB-GECO/GMQL_Package/blob/master/bin/GMQL-Submit-R)
-	This executable is used to submit GMQL script to GDMS engine **with** the use of GDMS repository. For example code see [GMQL examples](https://github.com/DEIB-GECO/GMQL/wiki/GMQL-Examples). The selection in this case is using dataset names from the repository and the materialization is to datasets in repository. This is simpler to track generated datasets and manage the data in the system.
+	This executable is used to submit GMQL script to GDMS engine **with** the use of GDMS repository. For example code see [GMQL examples](https://github.com/DEIB-GECO/GMQL/wiki/GMQL-Examples). The selection, in this case, is using dataset names from the repository and the materialization is to datasets in the repository. This is simpler to track generated datasets and manage the data in the system.
 	The following example read datasets from the repository and write the result in the repository: 
 	
 			bin/GMQL-Submit-R -scriptpath /home/user/GMQL/examples/GMQL_Submit_Repository_Example.gmql
@@ -81,7 +81,7 @@ You will find in the package **bin/ folder** the following shell executables:
 
 # One click Start
 
-We provided a shell code that adds four datasets to GDMS repository and another shell script to run four scripts on those daatasets. 
+We provided a shell code that adds four datasets to GDMS repository and another shell script to run four scripts on those datasets. 
 
 This code will add four datasets to the repository, run the code form GDMS installation folder:
 		
