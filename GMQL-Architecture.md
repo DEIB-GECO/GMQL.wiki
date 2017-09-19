@@ -1,6 +1,17 @@
+## Contents:
+* [Engine structure](#Engine-structure)
+* [Scripting GMQL](#Scripting-GMQL)
+  * [Scripting GMQL plain text](#scripting-gmql-plain-text)
+  * [GMQL APIs in Scala/Java](#gmql-apis-in-scalajava)
+* [Storage](#Storage)
+* [Deployment](#Deployment)
+  * [GMQL Engine Kernel](#gmql-engine-kernel)
+  * [GMQL Engine with repository](#gmql-engine-with-repository)
+  * [Web services dependancies](#web-services-dependancies)
 
-GMQL is a **Scalable Data Management Engine for Genomic Data**.  The Engine contains four layers as shown in the figure bellow :
-- Access Layer, includes 
+## Engine structure
+GMQL is a **Scalable Data Management Engine for Genomic Data**.  The Engine contains four layers as shown in the figure below :
+- Access Layer includes 
 	-  Intermediate Representation (IR) APIs,
 	-  Shell command line interface,
 	-  Web Services,
@@ -18,23 +29,23 @@ GMQL is a **Scalable Data Management Engine for Genomic Data**.  The Engine cont
 		- This package contains the implementation of the abstract class for DAG nodes. The implementation is written using Apache Flink data flow engine.
 	- SciDB Implementation: 
 		- This package contains the implementation of the abstract class for DAG nodes. The implementation is written using SciDB engine.
-- Repositories implementaions
+- Repositories implementations
 	- Local File System (LFS) repository, used when the installation is for a single machine.
 	- HDFS repository, used when Hadoop Distributed File System is selected as the storage 
-	- Remote File System (RFS), uses Apache Knox for connecting to remote HDFS. This is suitable when we have Application server for GMQL web interface, and a remote Hadoop cluster for execution and data storage.
+	- Remote File System (RFS), uses Apache Knox for connecting to remote HDFS. This is suitable when we have Application server for GMQL web interface and a remote Hadoop cluster for execution and data storage.
 
 ![GMQL Architecture](https://github.com/DEIB-GECO/GMQL/blob/master/docs/GMQL_V2_Architecture.png)
 
 Access GMQL web interface is [here](http://genomic.elet.polimi.it/gmql-rest/).
 Example of GMQL web services is [here](http://genomic.elet.polimi.it/gmql-rest/help).
-For examples on GMQL shell command line click [here](https://github.com/DEIB-GECO/GMQL/wiki/GMQL-Examples).
+For examples on GMQL shell command line click [here](./GMQL-Examples).
 
 ## Scripting GMQL  
 
 ### Scripting GMQL plain text 
 This will use GMQL compiler to compile the plain text into DAG nodes of GMQL. For more information on plain text scripting on GMQL, check [GMQL language Documentation](http://genomic.elet.polimi.it/gmql-rest/gmqlHelp). 
 
-Scripts input and output datasets can be folders or datasets name from the repository; this is dependent on the system deployment (deployment with/without repository). For examples, click [here](https://github.com/DEIB-GECO/GMQL/wiki/GMQL-Examples)
+Scripts input and output datasets can be folders or datasets name from the repository; this is dependent on the system deployment (deployment with/without repository). For examples, click [here](./GMQL-Examples)
 
 ### GMQL APIs in Scala/Java
 GMQL can be used programatically in Scala/Java code by calling GMQL APIs programatically. For more information and examples about calling GMQL API in Scala click [here](https://github.com/DEIB-GECO/GMQL/wiki/GMQL-APIs).
