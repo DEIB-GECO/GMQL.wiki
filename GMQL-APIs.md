@@ -1,5 +1,25 @@
+## Contents
+
+* [Dependencies](#dependencies-and-imports)
+* [Full example](#full-example)
+* [Select operation API](#select-operation-apis)
+* [Select operation With SemiJoin](#select-operation-with-semijoin)
+* [Genometric JOIN](#genometric-join-set-of-examples)
+* [Cover Operation](#cover-operation-set-of-examples)
+* [Genometric Map](#genometric-map-set-of-examples)
+* [Genometric Difference](#genometric-difference-set-of-examples)
+* [Union](#union-set-of-examples)
+* [Merge](#merge-set-of-examples)
+* [Order](#order-set-of-examples)
+* [Project](#project-set-of-examples)
+* [Extend](#extend-set-of-examples)
+* [Full Example of reading from memory and Collecting data to memory](#full-example-of-reading-from-memory-and-collecting-data-to-memory-after-execution)
+* [TAKE operation](#take-operation)
+
 
 This section does not use GMQL compiler.  GMQL Directed Acyclic Graph (DAG) APIs are called directly. We constructed an API  for each command of GMQL (11 commands); they allow the use of GMQL in programming languages. GMQL Engine was developed using [SCALA language](https://www.scala-lang.org/), the following examples are created in SCALA.
+
+## Dependencies and Imports
 
 Maven imports needed to run GMQL in your application. You can choose between Spark, Flink, or SciDB Implementations. In case of Flink implementation, you should include Flink GMQL implementation. It is better not to include both Spark and Flink in the same execution.
 
@@ -70,7 +90,7 @@ server.run()
 ```  
 
 
-####Select operation APIs
+#### Select operation APIs
 
 ```  
 import DataStructures.MetadataCondition._
@@ -87,7 +107,7 @@ val   reg_condition =
 val dag = s.SELECT(meta_condition, reg_condition)
 ``` 
 
-####Select operation With SemiJoin
+#### Select operation With SemiJoin
 
 ```
   val outputDS = DS1.SELECT(
