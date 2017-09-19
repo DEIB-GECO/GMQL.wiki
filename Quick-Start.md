@@ -1,9 +1,9 @@
-# Contents
-1. [Installation](https://github.com/DEIB-GECO/GMQL/wiki/GMQL-QuickStart#gdms-installation)
-2. [Examples](https://github.com/DEIB-GECO/GMQL/wiki/GMQL-QuickStart#quick-start-examples)
-3. [One-click Start](https://github.com/DEIB-GECO/GMQL/wiki/GMQL-QuickStart#one-click-start)
+## Contents
+1. [Installation](#gdms-installation)
+2. [Examples](#quick-start-examples)
+3. [One-click Start](#one-click-start)
 
-### Quick Start
+
 GMQL is a **GenoMetric Query Language**, that runs over GDMS, **Genomic Data Management System**. This manual will help you to install GDMS to get started scripting GMQL. 
 
 More information about [GDMS architecture](https://github.com/DEIB-GECO/GMQL/wiki/GMQL-Architecture) and and GDMS packages go to [GMQL](https://github.com/DEIB-GECO/GMQL/).
