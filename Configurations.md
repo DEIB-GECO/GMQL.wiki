@@ -1,9 +1,9 @@
-
+## Contents
 Two sets of configurations are set for **GMQL** Engine :
 	
-> - Repository configurations, set in <i class="icon-cog"></i> [repository.xml](https://github.com/DEIB-GECO/GMQL/blob/master/GMQL-Repository/src/main/resources/repository.xml) file.  
-> - Executors configurations  set in <i class="icon-cog"></i> [executor.xml](https://github.com/DEIB-GECO/GMQL/blob/master/GMQL-SManager/src/main/resources/executor.xml) file. 
-> 
+ - [Repository configurations](#repository-configurations), set in <i class="icon-cog"></i> [repository.xml](https://github.com/DEIB-GECO/GMQL/blob/master/GMQL-Repository/src/main/resources/repository.xml) file.  
+ - [Executors configurations](#launcher-configurations)  set in <i class="icon-cog"></i> [executor.xml](https://github.com/DEIB-GECO/GMQL/blob/master/GMQL-SManager/src/main/resources/executor.xml) file. 
+ 
 Repository Configurations: 
 -------------------------------------
 
