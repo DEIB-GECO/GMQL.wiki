@@ -1,4 +1,3 @@
-## Contents
 Two sets of configurations are set for **GMQL** Engine :
 	
  - [Repository configurations](#repository-configurations), set in <i class="icon-cog"></i> [repository.xml](https://github.com/DEIB-GECO/GMQL/blob/master/GMQL-Repository/src/main/resources/repository.xml) file.  
