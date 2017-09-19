@@ -17,7 +17,7 @@ A GMQL script is expressed as a sequence of GMQL operations with the following s
 where each dataset stands for a [Genomic Data Model (GDM)](./Data-set-structure) dataset. Operations are either unary (with one input dataset), or binary (with two input datasets), and construct one result dataset.
 
 For Quick Start please refer to:
-> [Installation Guide](./GMQL-QuickStart)
+> [Installation Guide](./Quick-Start)
 
 For detailed GMQL language documentation:
 > [GMQL Language Commands and documentation.](http://www.bioinformatics.deib.polimi.it/genomic_computing/GMQL/doc/GMQL_V2_manual.pdf)
