@@ -1,4 +1,4 @@
-## Contents
+### Contents
 1. [Installation](#gdms-installation)
 2. [Examples](#quick-start-examples)
 3. [One-click Start](#one-click-start)
