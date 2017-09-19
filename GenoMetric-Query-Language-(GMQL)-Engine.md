@@ -13,7 +13,7 @@ For detailed GMQL language documentation:
 
 
 For a look on GDMS architecture:
-> [Engine architecture and deployments.](docs/gmql_architecture.md)
+> [Engine architecture and deployments.](/GMQL-Architecture)
 
 
 For programatical importing of GDMS kernel JARs in Scala applications and programatically scripting GMQL in Scala: 
