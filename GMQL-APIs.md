@@ -18,7 +18,7 @@
   * [TAKE operation](#take-operation)
 
 
-This section does not use GMQL compiler.  GMQL Directed Acyclic Graph (DAG) APIs are called directly. We constructed an API  for each command of GMQL (11 commands); they allow the use of GMQL in programming languages. GMQL Engine was developed using [SCALA language](https://www.scala-lang.org/), the following examples are created in SCALA.
+This section does not use GMQL compiler.  GMQL Directed Acyclic Graph (DAG) APIs are called directly. We constructed an API  for each command of GMQL (11 commands); they allow the use of GMQL in programming languages. GMQL Engine was developed using [Scala language](https://www.scala-lang.org/), the following examples are created in Scala.
 
 ## Dependencies and Imports
 
