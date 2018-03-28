@@ -6,6 +6,6 @@
   * [Repository Manager](./Repository)
 * [How To Use](./How-To-Use)
   * [Configuration](./Configurations)
-  * [SCALA APIs](./GMQL-APIs)
+  * [Scala APIs](./GMQL-APIs)
   * [Shell API](./Linux-Shell-API)
   * [Examples](./GMQL-Examples)
