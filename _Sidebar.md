@@ -1,7 +1,7 @@
 * [Home](./)
 * [Quick Start](./Quick-Start)
 * [How It Works](./How-It-Works)
-  * [Dataset Structure](./Data-set-structure)
+  * [Dataset Structure](./Data-structure)
   * [Architecture](./GMQL-Architecture)
   * [Repository Manager](./Repository)
 * [How To Use](./How-To-Use)
