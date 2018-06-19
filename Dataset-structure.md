@@ -29,12 +29,18 @@ A metadata file contains a list of attribute names and values separated by a tab
 
 # File format
 
-In order to create the datasets which is available to the system, user provides pair of files region and its metadata. The metadata file name is same as the region file with a ".meta" suffix at the end.
+
+To create the datasets which is available to the system, user provides pair of files data and its metadata. The metadata file name is same as the region file with a ".meta" suffix at the end.
+
+Data files contains the same number of columns defined as in the schema file, otherwise the system discard the lines which is not compatable with respect to the schema definition, both the number of the columns and also the type of the column.
+
+
+Both file types are tab seperated as shown in the figure below and metadata files have two columns that contains attribute and value metadata pairs for each sample.
 
 Example region file        |  Example metadata file
 :-------------------------:|:-------------------------:
 ![RegionFile](images/region_example.png) |  ![GDM](images/metadata_example.png)
 
-Both file types are tab seperated and region files have the same number of the columns defined in the schema XML, and metadata files have two columns that contains attribute and value metadata pairs for each sample.
+
 
 
