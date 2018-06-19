@@ -25,3 +25,16 @@ Different datasets can have different schemas; GMQL engine takes care of the het
 A metadata file contains a list of attribute names and values separated by a tab. In the below example, we show two samples ( ID:1 and  ID:2 ). 
 
 ![GDM](https://github.com/DEIB-GECO/GMQL/blob/master/docs/GDM.png)
+
+
+# File format
+
+In order to create the datasets which is available to the system, user provides pair of files region and its metadata. The metadata file name is same as the region file with a ".meta" suffix at the end.
+
+Example region file        |  Example metadata file
+:-------------------------:|:-------------------------:
+![RegionFile](images/region_example.png) |  ![GDM](images/metadata_example.png)
+
+Both file types are tab seperated and region files have the same number of the columns defined in the schema XML, and metadata files have two columns that contains attribute and value metadata pairs for each sample.
+
+
