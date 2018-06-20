@@ -30,7 +30,7 @@ A metadata file contains a list of attribute names and values separated by a tab
 # File format
 
 
-To create a dataset, user provides data and metadata text files as pairs and a single schema file in XML format ([here]https://genome.ucsc.edu/FAQ/FAQformat#format12) for examples). The metadata file name needs to be the same as the data file full name (including its extension) with a ".meta" suffix.
+To create a dataset, user provides data and metadata text files as pairs and a single schema file in XML format ([here](https://genome.ucsc.edu/FAQ/FAQformat#format12) for examples). The metadata file name needs to be the same as the data file full name (including its extension) with a ".meta" suffix.
 
 Data files contain the same number of columns as defined in the schema file, otherwise the system discards the lines which are not compatible with respect to the schema definition. It checks both the number of the columns and the type of each column.
 
