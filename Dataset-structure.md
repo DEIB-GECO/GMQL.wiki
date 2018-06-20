@@ -30,12 +30,12 @@ A metadata file contains a list of attribute names and values separated by a tab
 # File format
 
 
-To create a dataset, user provides data and metadata files as pairs and a single schema file. The metadata file name needs to be as same as the data file with a ".meta" suffix.
+To create a dataset, user provides data and metadata files as pairs and a single schema file. The metadata file name needs to be the same as the data file full name (including its extension) with a ".meta" suffix.
 
-Data files contain the same number of columns defined as in the schema file, otherwise the system discards the lines which is not compatable with respect to the schema definition. It checks both the number of the columns and the type of the column.
+Data files contain the same number of columns as defined in the schema file, otherwise the system discards the lines which are not compatible with respect to the schema definition. It checks both the number of the columns and the type of each column.
 
 
-Both file types are tab seperated as shown in the Figure below. Metadata files have two columns as attribute and value pairs for each sample.
+Both file types are tab separated as shown in the Figure below. Metadata files have two columns as attribute and value pairs for each sample.
 
 Example data file        |  Example metadata file
 :-------------------------:|:-------------------------:
