@@ -33,6 +33,7 @@ A metadata file contains a list of attribute names and values separated by a tab
 To create a dataset, user must provide data and metadata text files as pairs, and a single schema file in XML format ([here](https://github.com/DEIB-GECO/GMQL-WEB/tree/master/conf/gmql_conf) for examples). The metadata file name needs to be the same as the data file full name (including its extension) with a ".meta" suffix.
 
 Data files can be in standard format ([here](https://github.com/DEIB-GECO/GMQL-WEB/wiki/file_formats) for supported formats) or in general tab-delimited format, whose structure is described by the associated schema file.
+
 Data files contain the same number of columns as defined in the schema file, otherwise the system discards the lines which are not compatible with respect to the schema definition. It checks both the number of the columns and the type of each column.
 
 
