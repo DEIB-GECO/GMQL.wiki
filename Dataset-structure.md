@@ -22,10 +22,10 @@ The samples of the same dataset must conform to a common schema for the attribut
 
 Different datasets can have different schemas; GMQL engine takes care of the heterogeneity of the datasets while performing GMQL operations.
 
-A metadata file contains a list of attribute names and values separated by a tab. In the below example, we show two samples ( ID:1 and  ID:2 ). 
+A metadata file contains a list of attribute names and values separated by a tab. In the below example, we show two samples ( ID:1 and  ID:2 ) and their overall data structure when loaded in memory. 
 
-![GDM](https://github.com/DEIB-GECO/GMQL/blob/master/docs/GDM.png)
-
+![GDM](https://github.com/DEIB-GECO/GMQL/blob/master/docs/GDMa.png)
+![GDM](https://github.com/DEIB-GECO/GMQL/blob/master/docs/GDMb.png)
 
 # File format
 
