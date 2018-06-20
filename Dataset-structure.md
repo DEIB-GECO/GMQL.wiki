@@ -37,7 +37,7 @@ Data files can be in standard format ([here](https://github.com/DEIB-GECO/GMQL-W
 Data files contain the same number of columns as defined in the schema file, otherwise the system discards the lines which are not compatible with respect to the schema definition. It checks both the number of the columns and the type of each column.
 
 
-Both file types are tab separated, as shown in the Figure below. Metadata files have two columns as attribute and value pairs for each sample.
+Both file types are tab separated, as shown in the figure below. Metadata files have two columns as attribute and value pairs for each sample.
 
 Example data file        |  Example metadata file
 :-------------------------:|:-------------------------:
