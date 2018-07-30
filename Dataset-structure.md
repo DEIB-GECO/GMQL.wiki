@@ -24,7 +24,7 @@ For example, a schema used for a dataset with custom file type is defined in an 
 Different datasets can have different schemas; GMQL engine handles the heterogeneity of the datasets while performing GMQL operations.
 
 A metadata file contains a list of attribute names and values separated by a tab. In the example provided below, we show two samples (ID:1 and  ID:2) and their overall data structure once they are loaded in memory.
-For example, the first region in ID:1 correspond to (1, "chr1", 10, 20, '*', 0.00025) in the internal representation. Sample 1 is also associated to metadata (1, antibody_target, H3K4me1), (1, cell, K562), and (1, data_type, Chip-seq).
+For example, the first region in ID:1 correspond to (1, "chr1", 10, 20, '*', 0.00025) in the internal representation. Sample 1 is also associated with metadata (1, antibody_target, H3K4me1), (1, cell, K562), and (1, data_type, Chip-seq).
  
 The structure of input data files is described in the following section (File format). 
 
