@@ -1,7 +1,7 @@
 Two sets of configurations are set for **GMQL** Engine :
 	
  - [Repository configurations](#repository-configurations), set in <i class="icon-cog"></i> [repository.xml](https://github.com/DEIB-GECO/GMQL/blob/master/GMQL-Repository/src/main/resources/repository.xml) file.  
- - [Executors configurations](#launcher-configurations)  set in <i class="icon-cog"></i> [executor.xml](https://github.com/DEIB-GECO/GMQL/blob/master/GMQL-SManager/src/main/resources/executor.xml) file. 
+ - [Executors configurations](#executors-configurations)  set in <i class="icon-cog"></i> [executor.xml](https://github.com/DEIB-GECO/GMQL/blob/master/GMQL-SManager/src/main/resources/executor.xml) file. 
  
 Repository Configurations: 
 -------------------------------------
@@ -17,7 +17,7 @@ HADOOP_CONF_DIR|/usr/local/hadoop/etc/hadoop/|The location of Hadoop configurati
 GMQL_CONF_DIR|$GMQL_INSTALLATION/conf|The folder location <i class="icon-folder-open"></i> of GMQL configuration files. 
 DISK_QUOTA | <code>undefined<code> | Defines the maximum amount of disk space, expressed in KB, associated to the user category defined through the attribute <I>user-category</I>. If no disk quota is defined for a user category it will be assumed as unlimited. Further details below.
 
-Launcher Configurations: 
+Executors Configurations: 
 -------------------------------------
 
 Property Name  | Default  | Meaning
