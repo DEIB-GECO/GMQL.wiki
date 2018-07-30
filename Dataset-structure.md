@@ -9,16 +9,16 @@ The sample data files of the same dataset must conform to a common schema for th
 For example, a schema used for a dataset with custom file type is defined in an XML file as follows:
 
 ```
-	<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-	<gmqlSchemaCollection name="GLOBAL_SCHEMAS" xmlns="http://www.bioinformatics.deib.polimi.it/GMQL/">
-		<gmqlSchema name="TAB_DELIMITED_EXAMPLE" type="TAB">
-			<field type="STRING">chrom</field>
-			<field type="LONG">start</field>
-			<field type="LONG">stop</field>
-			<field type="CHAR">strand</field>
-			<field type="DOUBLE">pvalue</field>
-		</gmqlSchema>
-	</gmqlSchemaCollection>
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<gmqlSchemaCollection name="GLOBAL_SCHEMAS" xmlns="http://www.bioinformatics.deib.polimi.it/GMQL/">
+    <gmqlSchema name="TAB_DELIMITED_EXAMPLE" type="TAB">
+        <field type="STRING">chrom</field>
+        <field type="LONG">start</field>
+        <field type="LONG">stop</field>
+        <field type="CHAR">strand</field>
+        <field type="DOUBLE">pvalue</field>
+    </gmqlSchema>
+</gmqlSchemaCollection>
 ```
 
 Different datasets can have different schemas; GMQL engine handles the heterogeneity of the datasets while performing GMQL operations.
@@ -41,9 +41,9 @@ Data files can be in standard format ([here](https://github.com/DEIB-GECO/GMQL-W
 Data files contain the same number of columns as defined in the schema file, otherwise the system discards the lines which are not compatible with respect to the schema definition. Both the number of the columns and the type of each column are checked.
 
 
-Both data files and metadata files are tab separated. Metadata files have two columns: the first represents the attribute, and the second represents the value.  The figure below shows the input files structure for the example previously described.
+Both data files and metadata files are tab separated. Metadata files have two columns: the first represents the attribute, and the second represents the value.  The figure below shows the input files structure for the first sample in the example previously described.
 
-Example data file        |  Example metadata file
+Example data file          |  Example metadata file
 :-------------------------:|:-------------------------:
 ![DataFile](images/region_example.png) |  ![GDM](images/metadata_example.png)
 
