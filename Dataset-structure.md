@@ -34,7 +34,7 @@ The structure of input data files is described in the following section (File fo
 # File format
 
 
-To create a dataset, user must provide data and metadata text files as pairs, along with a single schema file in XML format ([here](https://github.com/DEIB-GECO/GMQL-WEB/tree/master/conf/gmql_conf) for examples). The metadata file name needs to be the same as the data file full name (including its extension) with a ".meta" suffix. For example, to a data file _sample1.bed_ will correspond the metadata file _sample1.bed.meta_.
+To create a dataset, user must provide data and metadata text files as pairs, along with a single schema file in XML format ([here](https://github.com/DEIB-GECO/GMQL-WEB/tree/master/conf/gmql_conf) for examples). The metadata file name needs to be the same as the data file full name (including its extension) with a ".meta" suffix. For example, to a data file _sample1.bed_ it must correspond the metadata file _sample1.bed.meta_.
 
 Data files can be in standard format ([here](https://github.com/DEIB-GECO/GMQL-WEB/wiki/file_formats) for supported formats) or in general tab-delimited format, whose structure is described by the associated schema file.
 
