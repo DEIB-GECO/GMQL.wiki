@@ -1,11 +1,11 @@
 
 A dataset consists of a set of _sample data files_, a set of _metadata files_ describing the samples, and a _schema file_.
 
-A GMQL dataset is based on the [Genomic Data Model (GDM)](http://www.sciencedirect.com/science/article/pii/S1046202316303012). In GDM, every sample file should be associated with a metadata file with the same name.
+A GMQL dataset is based on the [Genomic Data Model (GDM)](http://www.sciencedirect.com/science/article/pii/S1046202316303012). In GDM, every sample file must be associated with a metadata file with the same name.
 
 The sample data file contains genomic regions information: a region is a genomic interval that is described by a chromosome number, start position, end position, strand, and a set of optional attributes that additionally characterize the region (such as score, p-value, or q-value). 
 
-The samples of the same dataset must conform to a common schema for the attributes; this schema is either a well-known standard schema (which can be selected from a list of well-known formats, such as [BED](https://genome.ucsc.edu/FAQ/FAQformat#format1), [Narrow peaks](https://genome.ucsc.edu/FAQ/FAQformat#format12), or [Broad Peaks](https://genome.ucsc.edu/FAQ/FAQformat#format13)) or it is custom, therefore needs to be manually uploaded with the dataset. 
+The sample data files of the same dataset must conform to a common schema for the attributes; this schema is either a well-known standard schema (which can be selected from a list of well-known formats, such as [BED](https://genome.ucsc.edu/FAQ/FAQformat#format1), [Narrow peaks](https://genome.ucsc.edu/FAQ/FAQformat#format12), or [Broad Peaks](https://genome.ucsc.edu/FAQ/FAQformat#format13)) or it is custom; in the latter case it needs to be uploaded with the dataset. 
 For example, a schema used for a dataset with custom file type is defined in an XML file as follows:
 
 ```
